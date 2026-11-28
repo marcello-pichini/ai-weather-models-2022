@@ -1,0 +1,8 @@
+weatherbench2 @ git+https://github.com/google-research/weatherbench2.git
+xarray
+zarr
+gcsfs
+dask
+numpy
+pandas
+matplotlib
