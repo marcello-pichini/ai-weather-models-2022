@@ -42,14 +42,19 @@ numpy 2.5.5, pandas 3.1.1, matplotlib 3.11.2, weatherbench2 0.2.1 (GitHub).
 - `make_charts.py`: `rmse_2022.csv`, `share_lowest_error_2022.csv`, `pairwise_win_rate_2022.csv`, both figures
 - `crosscheck_*.py` / `crosscheck_*_2022.csv`: independent and official cross-checks
 - `crosscheck_2020/rmse_2020.csv`: earlier 2020 run (ERA5-initialized GraphCast vs HRES), kept as the leaderboard cross-check cited in the article
+- `crosscheck_2020/day1_runs_2020.py` → `day1_mse_per_run_2020.csv`: the 2020 day-1 run-by-run figures quoted in the article (732 runs)
+- `crosscheck_2020/official_2020.py` → `crosscheck_official_2020.csv`: `rmse_2020.csv` against the official 2020 results
 
 RMSE = sqrt(mean over runs of the area-weighted MSE), as in WeatherBench 2. Win statistics compare
 per-run MSE; 90% intervals come from a block bootstrap over blocks of 28–29 consecutive runs (about 14 days).
 
 ## Data and licences
 
+Code: MIT licence (see `LICENSE`). Result tables and figures are derived from the data below.
+
 WeatherBench 2 (Rasp et al., 2024, JAMES, doi:10.1029/2023MS004019). GraphCast forecasts © Google LLC,
-CC BY 4.0. Aurora forecasts by Microsoft Research, distributed via WeatherBench 2; unlike the other
-datasets used here, the bucket folder has no licence file, so this repository contains only
-scores computed from those forecasts, not the forecasts themselves. IFS HRES and HRES analysis © ECMWF. ERA5 and climatology: contains modified
+CC BY 4.0. Aurora forecasts were provided by Microsoft Research to WeatherBench 2 as a benchmark baseline
+(https://github.com/microsoft/aurora/issues/54); unlike the other datasets used here, the bucket
+folder has no licence file, so this repository contains only scores computed from those
+forecasts, not the forecasts themselves. IFS HRES and HRES analysis © ECMWF. ERA5 and climatology: contains modified
 Copernicus Climate Change Service information (2026).
